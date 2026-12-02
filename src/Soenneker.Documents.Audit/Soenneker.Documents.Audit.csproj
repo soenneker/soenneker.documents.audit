@@ -44,7 +44,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Documents.Document" Version="11.0.2774" />
+        <PackageReference Include="Soenneker.Documents.Document" Version="11.0.2775" />
         <PackageReference Include="Soenneker.Enums.CrudEventTypes" Version="11.0.89" />
     </ItemGroup>
     <ItemGroup>
